@@ -5,7 +5,6 @@ import androidx.compose.animation.core.tween
 import androidx.navigation.NavGraphBuilder
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.composable
-import com.example.yapracticumsprint27cohort23.base.BaseThird
 import com.example.yapracticumsprint27cohort23.base.ThirdScreen
 import com.example.yapracticumsprint27cohort23.screens.second.SecondScreen
 
@@ -36,7 +35,7 @@ fun NavGraphBuilder.secondScreenNavigation(navController: NavHostController) {
         SecondScreen(
             onNextScreen = {
                 navController.navigate(
-                    BaseThird(
+                    ThirdScreen(
                         superArgument = "Hey, I'm a super argument!"
                     )
                 )
